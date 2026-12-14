@@ -1,9 +1,3 @@
 rootProject.name = "BastionShield"
 
-include(
-    "bastion-bootstrap",
-    "bastion-core",
-    "bastion-network",
-    "bastion-protocol",
-    "bastion-security"
-)
+include("bastion-bootstrap", "bastion-core", "bastion-network", "bastion-protocol", "bastion-security", "bastion-test-limbo")

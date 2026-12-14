@@ -1,0 +1,14 @@
+.gradle/
+**/build/
+.idea/
+*.iml
+out/
+*.log
+.env
+.env.*
+!.env.example
+config/local/
+secrets/
+*.jks
+*.p12
+*.pem
